@@ -10,7 +10,7 @@ for /f "delims=" %%i in ('where py 2^>nul') do call :probe "%%i"
 
 if not defined PY goto notfound
 "%PY%" "%~dp0key_wizard.py"
-goto done
+exit /b %ERRORLEVEL%
 
 :probe
 if defined PY exit /b
@@ -22,6 +22,5 @@ exit /b
 :notfound
 echo Python with wxPython and pynput not found.
 echo Install Python 3 then run: python -m pip install -r requirements.txt
-
-:done
 pause
+exit /b 1

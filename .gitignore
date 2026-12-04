@@ -35,6 +35,9 @@ htmlcov/
 scripts/*.json
 tasks.json
 
+# --- 图标 ---
+icons/*.png
+
 # --- 日志 ---
 *.log
 
