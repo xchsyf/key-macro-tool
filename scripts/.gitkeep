@@ -1,0 +1,1 @@
+# 保留 scripts/ 目录结构；录制的 *.json 脚本不入库（见 .gitignore）

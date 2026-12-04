@@ -1,0 +1,59 @@
+# ============================================================
+# 按键精灵 (key-macro-tool) — Git 忽略规则
+# ============================================================
+
+# --- Python 字节码 / 缓存 ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# --- 打包 / 构建产物 ---
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# --- 虚拟环境 ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Python 工具缓存 ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+# --- 运行时数据 ---
+# 录制脚本含明文键鼠操作（可能敏感），定时任务配置含本机绝对路径，均不入库
+scripts/*.json
+tasks.json
+
+# --- 日志 ---
+*.log
+
+# --- 编辑器 / IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Windows 系统文件 ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+*.lnk
+~$*
+
+# --- macOS ---
+.DS_Store
+
+# --- WorkBuddy 工作区数据 ---
+.workbuddy/
