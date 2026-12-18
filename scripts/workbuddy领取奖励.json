@@ -1,0 +1,55 @@
+{
+ "format": "key-wizard/script",
+ "name": "workbuddy领取奖励.json",
+ "created": "2026-12-14T14:41:47",
+ "actions": [
+  {
+   "type": "click",
+   "x": 99,
+   "y": 1012,
+   "button": "left",
+   "count": 1,
+   "pause": 1000
+  },
+  {
+   "type": "click",
+   "x": 204,
+   "y": 686,
+   "button": "left",
+   "count": 1,
+   "pause": 5000
+  },
+  {
+   "type": "click",
+   "x": 839,
+   "y": 635,
+   "button": "left",
+   "count": 1,
+   "pause": 1000
+  },
+  {
+   "type": "click",
+   "x": 850,
+   "y": 744,
+   "button": "left",
+   "count": 1,
+   "pause": 1000
+  },
+  {
+   "type": "click",
+   "x": 1406,
+   "y": 232,
+   "button": "left",
+   "count": 1,
+   "pause": 1000
+  },
+  {
+   "type": "click",
+   "x": 1895,
+   "y": 14,
+   "button": "left",
+   "count": 1,
+   "pause": 1000
+  }
+ ]
+}

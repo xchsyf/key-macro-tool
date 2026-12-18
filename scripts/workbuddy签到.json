@@ -1,0 +1,79 @@
+{
+ "format": "key-wizard/script",
+ "name": "workbuddy签到",
+ "created": "2026-12-15T10:03:55",
+ "actions": [
+  {
+   "type": "click",
+   "x": 96,
+   "y": 1012,
+   "button": "left",
+   "count": 1,
+   "pause": 1000
+  },
+  {
+   "type": "click",
+   "x": 254,
+   "y": 616,
+   "button": "left",
+   "count": 1,
+   "pause": 1000
+  },
+  {
+   "type": "click",
+   "x": 217,
+   "y": 955,
+   "button": "left",
+   "count": 1,
+   "pause": 1000
+  },
+  {
+   "type": "click",
+   "x": 92,
+   "y": 1014,
+   "button": "left",
+   "count": 1,
+   "pause": 1000
+  },
+  {
+   "type": "click",
+   "x": 203,
+   "y": 686,
+   "button": "left",
+   "count": 1,
+   "pause": 5000
+  },
+  {
+   "type": "click",
+   "x": 855,
+   "y": 635,
+   "button": "left",
+   "count": 1,
+   "pause": 1000
+  },
+  {
+   "type": "click",
+   "x": 958,
+   "y": 750,
+   "button": "left",
+   "count": 1,
+   "pause": 1000
+  },
+  {
+   "type": "click",
+   "x": 1408,
+   "y": 232,
+   "button": "left",
+   "count": 1,
+   "pause": 1000
+  },
+  {
+   "type": "click",
+   "x": 1895,
+   "y": 12,
+   "button": "left",
+   "count": 1,
+   "pause": 0
+  }
+ ]
+}

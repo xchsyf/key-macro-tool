@@ -32,8 +32,8 @@ htmlcov/
 
 # --- 运行时数据 ---
 # 录制脚本含明文键鼠操作（可能敏感），定时任务配置含本机绝对路径，均不入库
-scripts/*.json
-tasks.json
+# scripts/*.json
+# tasks.json
 
 # --- 图标 ---
 icons/*.png

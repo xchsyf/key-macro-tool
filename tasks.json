@@ -1,0 +1,43 @@
+{
+ "format": "key-wizard/tasks-2",
+ "tasks": [
+  {
+   "id": "t_0862f3ce",
+   "name": "workbuddy签到",
+   "enabled": false,
+   "mode": "daily",
+   "triggers": [
+    "06:00:00",
+    "13:00:00"
+   ],
+   "last_run": {
+    "06:00:00": "2026-12-18",
+    "13:00:00": "2026-12-18"
+   },
+   "script": "F:\\git\\key-macro-tool\\scripts\\workbuddy签到.json",
+   "loop": 1,
+   "app_path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\WorkBuddy\\WorkBuddy.exe",
+   "app_args": "",
+   "app_delay": 5
+  },
+  {
+   "id": "t_65e6d358",
+   "name": "workbuddy领取奖励",
+   "enabled": false,
+   "mode": "daily",
+   "triggers": [
+    "11:00:00",
+    "18:00:00"
+   ],
+   "last_run": {
+    "11:00:00": "2026-12-18",
+    "18:00:00": "2026-12-17"
+   },
+   "script": "F:\\git\\key-macro-tool\\scripts\\workbuddy领取奖励.json",
+   "loop": 1,
+   "app_path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\WorkBuddy\\WorkBuddy.exe",
+   "app_args": "",
+   "app_delay": 5
+  }
+ ]
+}
